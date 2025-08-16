@@ -1,0 +1,20 @@
+{
+  "short_name": "טיימר קולי",
+  "name": "טיימר קולי - זיהוי קולי בעברית",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiM2NjdlZWEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNFYxMkMxNCAxMy4xIDEzLjEgMTQgMTIgMTRTMTAgMTMuMSAxMCAxMlY0QzEwIDIuOSAxMC45IDIgMTIgMlpNMTkgMTBWMTJDMTkgMTUuNTMgMTYuMzkgMTguNDQgMTMgMTguOTNWMjJIMTFWMTguOTNDNy42MSAxOC40NCA1IDE1LjUzIDUgMTJWMTBIN1YxMkM3IDE0Ljc2IDkuMjQgMTcgMTIgMTdTMTcgMTQuNzYgMTcgMTJWMTBIMTlaIi8+Cjwvc3ZnPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#667eea",
+  "background_color": "#667eea",
+  "orientation": "portrait",
+  "lang": "he",
+  "dir": "rtl",
+  "categories": ["productivity", "utilities"],
+  "description": "אפליקציית טיימר עם פקודות קוליות בעברית"
+}
